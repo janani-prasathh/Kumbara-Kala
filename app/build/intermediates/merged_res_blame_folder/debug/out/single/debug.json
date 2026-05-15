@@ -1,0 +1,194 @@
+[
+    {
+        "merged": "com.kumbarakala.app-merged_res-45:/drawable_bg_dot_white.xml.flat",
+        "source": "com.kumbarakala.app-main-47:/drawable/bg_dot_white.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-merged_res-45:/drawable_bg_artisan_header.xml.flat",
+        "source": "com.kumbarakala.app-main-47:/drawable/bg_artisan_header.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-merged_res-45:/xml_file_paths.xml.flat",
+        "source": "com.kumbarakala.app-main-47:/xml/file_paths.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-merged_res-45:/drawable_ic_info.xml.flat",
+        "source": "com.kumbarakala.app-main-47:/drawable/ic_info.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-merged_res-45:/drawable_gradient_image_bottom.xml.flat",
+        "source": "com.kumbarakala.app-main-47:/drawable/gradient_image_bottom.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-merged_res-45:/layout_activity_splash.xml.flat",
+        "source": "com.kumbarakala.app-main-47:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-merged_res-45:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.kumbarakala.app-main-47:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-merged_res-45:/layout_fragment_maker.xml.flat",
+        "source": "com.kumbarakala.app-main-47:/layout/fragment_maker.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-merged_res-45:/drawable_ic_download.xml.flat",
+        "source": "com.kumbarakala.app-main-47:/drawable/ic_download.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-merged_res-45:/drawable_bg_input_field.xml.flat",
+        "source": "com.kumbarakala.app-main-47:/drawable/bg_input_field.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-merged_res-45:/mipmap-xhdpi_ic_launcher_round.xml.flat",
+        "source": "com.kumbarakala.app-main-47:/mipmap-xhdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-merged_res-45:/mipmap-mdpi_ic_launcher.xml.flat",
+        "source": "com.kumbarakala.app-main-47:/mipmap-mdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-merged_res-45:/drawable_bg_button_outline.xml.flat",
+        "source": "com.kumbarakala.app-main-47:/drawable/bg_button_outline.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-merged_res-45:/drawable_bg_trust_seal.xml.flat",
+        "source": "com.kumbarakala.app-main-47:/drawable/bg_trust_seal.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-merged_res-45:/layout_fragment_catalog.xml.flat",
+        "source": "com.kumbarakala.app-main-47:/layout/fragment_catalog.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-merged_res-45:/drawable_bg_badge.xml.flat",
+        "source": "com.kumbarakala.app-main-47:/drawable/bg_badge.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-merged_res-45:/drawable_bg_product_card.xml.flat",
+        "source": "com.kumbarakala.app-main-47:/drawable/bg_product_card.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-merged_res-45:/drawable_bg_badge_circle.xml.flat",
+        "source": "com.kumbarakala.app-main-47:/drawable/bg_badge_circle.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-merged_res-45:/drawable_bg_button_whatsapp.xml.flat",
+        "source": "com.kumbarakala.app-main-47:/drawable/bg_button_whatsapp.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-merged_res-45:/mipmap-xxxhdpi_ic_launcher_round.xml.flat",
+        "source": "com.kumbarakala.app-main-47:/mipmap-xxxhdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-merged_res-45:/drawable_bg_icon_btn.xml.flat",
+        "source": "com.kumbarakala.app-main-47:/drawable/bg_icon_btn.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-merged_res-45:/navigation_nav_graph.xml.flat",
+        "source": "com.kumbarakala.app-main-47:/navigation/nav_graph.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-merged_res-45:/drawable_ic_camera.xml.flat",
+        "source": "com.kumbarakala.app-main-47:/drawable/ic_camera.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-merged_res-45:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.kumbarakala.app-main-47:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-merged_res-45:/mipmap-hdpi_ic_launcher.xml.flat",
+        "source": "com.kumbarakala.app-main-47:/mipmap-hdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-merged_res-45:/drawable_bg_splash_icon.xml.flat",
+        "source": "com.kumbarakala.app-main-47:/drawable/bg_splash_icon.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-merged_res-45:/mipmap-xhdpi_ic_launcher.xml.flat",
+        "source": "com.kumbarakala.app-main-47:/mipmap-xhdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-merged_res-45:/color_selector_nav_item.xml.flat",
+        "source": "com.kumbarakala.app-main-47:/color/selector_nav_item.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-merged_res-45:/font_cormorant_garamond.xml.flat",
+        "source": "com.kumbarakala.app-main-47:/font/cormorant_garamond.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-merged_res-45:/drawable_bg_clay_texture.xml.flat",
+        "source": "com.kumbarakala.app-main-47:/drawable/bg_clay_texture.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-merged_res-45:/drawable_ic_back.xml.flat",
+        "source": "com.kumbarakala.app-main-47:/drawable/ic_back.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-merged_res-45:/drawable_ic_share.xml.flat",
+        "source": "com.kumbarakala.app-main-47:/drawable/ic_share.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-merged_res-45:/layout_activity_main.xml.flat",
+        "source": "com.kumbarakala.app-main-47:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-merged_res-45:/drawable_bg_rural_circle.xml.flat",
+        "source": "com.kumbarakala.app-main-47:/drawable/bg_rural_circle.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-merged_res-45:/mipmap-hdpi_ic_launcher_round.xml.flat",
+        "source": "com.kumbarakala.app-main-47:/mipmap-hdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-merged_res-45:/layout_item_product.xml.flat",
+        "source": "com.kumbarakala.app-main-47:/layout/item_product.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-merged_res-45:/drawable_bg_natural_circle.xml.flat",
+        "source": "com.kumbarakala.app-main-47:/drawable/bg_natural_circle.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-merged_res-45:/drawable_bg_eco_circle.xml.flat",
+        "source": "com.kumbarakala.app-main-47:/drawable/bg_eco_circle.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-merged_res-45:/drawable_bg_logo_icon.xml.flat",
+        "source": "com.kumbarakala.app-main-47:/drawable/bg_logo_icon.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-merged_res-45:/mipmap-xxxhdpi_ic_launcher.xml.flat",
+        "source": "com.kumbarakala.app-main-47:/mipmap-xxxhdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-merged_res-45:/mipmap-xxhdpi_ic_launcher_round.xml.flat",
+        "source": "com.kumbarakala.app-main-47:/mipmap-xxhdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-merged_res-45:/drawable_bg_bottom_nav.xml.flat",
+        "source": "com.kumbarakala.app-main-47:/drawable/bg_bottom_nav.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-merged_res-45:/mipmap-xxhdpi_ic_launcher.xml.flat",
+        "source": "com.kumbarakala.app-main-47:/mipmap-xxhdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-merged_res-45:/layout_activity_card_preview.xml.flat",
+        "source": "com.kumbarakala.app-main-47:/layout/activity_card_preview.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-merged_res-45:/mipmap-mdpi_ic_launcher_round.xml.flat",
+        "source": "com.kumbarakala.app-main-47:/mipmap-mdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-merged_res-45:/drawable_bg_button_primary.xml.flat",
+        "source": "com.kumbarakala.app-main-47:/drawable/bg_button_primary.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-merged_res-45:/drawable_ic_catalog.xml.flat",
+        "source": "com.kumbarakala.app-main-47:/drawable/ic_catalog.xml"
+    },
+    {
+        "merged": "com.kumbarakala.app-merged_res-45:/drawable_ic_maker.xml.flat",
+        "source": "com.kumbarakala.app-main-47:/drawable/ic_maker.xml"
+    }
+]

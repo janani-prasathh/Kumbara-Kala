@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Clay Primary Palette (from prototype) -->
+    <color name="clay_primary">#BC544B</color>
+    <color name="clay_dark">#3E2723</color>
+    <color name="clay_medium">#5D4037</color>
+    <color name="clay_muted">#8C7B6B</color>
+    <color name="clay_bg">#FDFCF7</color>
+    <color name="clay_accent">#E8E1D5</color>
+    <color name="clay_surface">#F5F2ED</color>
+    <color name="clay_primary_10">#1ABC544B</color>
+    <color name="clay_primary_20">#33BC544B</color>
+    <color name="clay_primary_30">#4DBC544B</color>
+
+    <!-- WhatsApp -->
+    <color name="whatsapp_green">#25D366</color>
+    <color name="whatsapp_green_20">#3325D366</color>
+
+    <!-- Trust Seal Colors -->
+    <color name="eco_green">#2E7D32</color>
+    <color name="eco_green_bg">#F1F8E9</color>
+    <color name="rural_red">#C62828</color>
+    <color name="rural_red_bg">#FFEBEE</color>
+    <color name="natural_orange">#E65100</color>
+    <color name="natural_orange_bg">#FFF3E0</color>
+
+    <!-- Standard -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+    <color name="overlay_dark">#33000000</color>
+    <color name="card_shadow">#263E2723</color>
+</resources>

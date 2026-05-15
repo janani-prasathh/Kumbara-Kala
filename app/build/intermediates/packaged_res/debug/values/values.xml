@@ -1,0 +1,180 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="com_google_android_gms_fonts_certs">
+        <item>@array/com_google_android_gms_fonts_certs_dev</item>
+        <item>@array/com_google_android_gms_fonts_certs_prod</item>
+    </array>
+    <string-array name="com_google_android_gms_fonts_certs_dev">
+        <item>MIIEqDCCA5CgAwIBAgIJANWFuGx90071MA0GCSqGSIb3DQEBBAUAMIGUMQswCQYD</item>
+    </string-array>
+    <string-array name="com_google_android_gms_fonts_certs_prod">
+        <item>MIIEQzCCAyugAwIBAgIJAMLgh0ZkSjCNMA0GCSqGSIb3DQEBBAUAMHMxCzAJBgNV</item>
+    </string-array>
+    <color name="black">#000000</color>
+    <color name="card_shadow">#263E2723</color>
+    <color name="clay_accent">#E8E1D5</color>
+    <color name="clay_bg">#FDFCF7</color>
+    <color name="clay_dark">#3E2723</color>
+    <color name="clay_medium">#5D4037</color>
+    <color name="clay_muted">#8C7B6B</color>
+    <color name="clay_primary">#BC544B</color>
+    <color name="clay_primary_10">#1ABC544B</color>
+    <color name="clay_primary_20">#33BC544B</color>
+    <color name="clay_primary_30">#4DBC544B</color>
+    <color name="clay_surface">#F5F2ED</color>
+    <color name="eco_green">#2E7D32</color>
+    <color name="eco_green_bg">#F1F8E9</color>
+    <color name="natural_orange">#E65100</color>
+    <color name="natural_orange_bg">#FFF3E0</color>
+    <color name="overlay_dark">#33000000</color>
+    <color name="rural_red">#C62828</color>
+    <color name="rural_red_bg">#FFEBEE</color>
+    <color name="transparent">#00000000</color>
+    <color name="whatsapp_green">#25D366</color>
+    <color name="whatsapp_green_20">#3325D366</color>
+    <color name="white">#FFFFFF</color>
+    <dimen name="artisan_image_size">120dp</dimen>
+    <dimen name="bottom_nav_height">72dp</dimen>
+    <dimen name="bottom_nav_margin">16dp</dimen>
+    <dimen name="bottom_nav_radius">24dp</dimen>
+    <dimen name="card_elevation">12dp</dimen>
+    <dimen name="card_radius">24dp</dimen>
+    <dimen name="card_radius_large">32dp</dimen>
+    <dimen name="card_radius_xlarge">40dp</dimen>
+    <dimen name="icon_size_md">24dp</dimen>
+    <dimen name="icon_size_sm">18dp</dimen>
+    <dimen name="product_image_height">240dp</dimen>
+    <dimen name="spacing_lg">24dp</dimen>
+    <dimen name="spacing_md">16dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_xl">32dp</dimen>
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_xxl">48dp</dimen>
+    <dimen name="trust_seal_size">80dp</dimen>
+    <string name="app_name">Kumbara-Kala</string>
+    <string name="app_tagline">Legacy of Clay</string>
+    <string name="artisan_label">Legacy Artisan</string>
+    <string name="artisan_legacy">Preserving 5 Generations of Legacy</string>
+    <string name="artisan_name_hint">Potter\'s Name</string>
+    <string name="artisan_phone_hint">+91 00000 00000</string>
+    <string name="artisan_phone_label">Business Phone (Displayed on Card)</string>
+    <string name="artisan_phone_note">Only used for Story Card generation</string>
+    <string name="btn_create_card">Create Story Card</string>
+    <string name="btn_generate">Generate Benefit Card</string>
+    <string name="btn_save_gallery">Save to Gallery</string>
+    <string name="btn_share_whatsapp">Share on WhatsApp</string>
+    <string name="card_ai_note">AI will personalize your Heritage Card</string>
+    <string name="card_badge">Generation Successful</string>
+    <string name="card_brand">KUMBARA-KALA • THE LEGACY OF CLAY</string>
+    <string name="card_empty_hint">Craft a card to see it here</string>
+    <string name="card_heritage_by">HERITAGE CRAFT BY</string>
+    <string name="card_legacy_selection">Legacy Selection</string>
+    <string name="card_saved">Card saved to Gallery!</string>
+    <string name="card_subtitle">Long-press image to save, or share directly on WhatsApp.</string>
+    <string name="card_title">Legacy Story Card</string>
+    <string name="catalog_badge">Visual Marketing Suite</string>
+    <string name="catalog_subtitle">Turn your traditional crafts into digital stories that highlight health, science, and heritage.</string>
+    <string name="catalog_title">Digital Story Catalog</string>
+    <string name="error_api_key">Please add your Gemini API key in local.properties</string>
+    <string name="error_card_save">Failed to save card</string>
+    <string name="error_network">Network error. Using default benefits.</string>
+    <string name="generating_card">Crafting Story…</string>
+    <string name="meet_maker">Meet the Maker</string>
+    <string name="nav_catalog">Catalog</string>
+    <string name="nav_maker">Maker</string>
+    <string name="trust_eco">100% Eco</string>
+    <string name="trust_natural">Natural Cook</string>
+    <string name="trust_rural">Support Rural</string>
+    <string name="whatsapp_not_installed">WhatsApp is not installed</string>
+    <string name="whatsapp_text">Check out this handcrafted %1$s! It has amazing health benefits. Crafted by %2$s. Reach me at %3$s</string>
+    <style name="TextAppearance.KumbaraKala.Badge">
+        <item name="android:textSize">9sp</item>
+        <item name="android:letterSpacing">0.15</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/clay_primary</item>
+    </style>
+    <style name="TextAppearance.KumbaraKala.Display" parent="TextAppearance.MaterialComponents.Headline3">
+        <item name="fontFamily">@font/cormorant_garamond</item>
+        <item name="android:fontFamily">@font/cormorant_garamond</item>
+        <item name="android:textColor">@color/clay_dark</item>
+        <item name="android:textStyle">bold|italic</item>
+    </style>
+    <style name="TextAppearance.KumbaraKala.Label">
+        <item name="android:textSize">10sp</item>
+        <item name="android:letterSpacing">0.2</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/clay_muted</item>
+    </style>
+    <style name="TextAppearance.KumbaraKala.Title" parent="TextAppearance.MaterialComponents.Headline5">
+        <item name="fontFamily">@font/cormorant_garamond</item>
+        <item name="android:fontFamily">@font/cormorant_garamond</item>
+        <item name="android:textColor">@color/clay_dark</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="Theme.KumbaraKala" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/clay_primary</item>
+        <item name="colorPrimaryVariant">@color/clay_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/clay_medium</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:colorBackground">@color/clay_bg</item>
+        <item name="colorSurface">@color/clay_surface</item>
+        <item name="colorOnSurface">@color/clay_dark</item>
+        <item name="android:statusBarColor">@color/clay_bg</item>
+        <item name="android:navigationBarColor">@color/clay_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:fontFamily">@font/cormorant_garamond</item>
+    </style>
+    <style name="Theme.KumbaraKala.Splash" parent="Theme.KumbaraKala">
+        <item name="android:statusBarColor">@color/clay_primary</item>
+        <item name="android:navigationBarColor">@color/clay_primary</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+    <style name="Widget.KumbaraKala.BottomNav" parent="Widget.MaterialComponents.BottomNavigationView">
+        <item name="backgroundTint">@color/white</item>
+        <item name="itemIconTint">@color/selector_nav_item</item>
+        <item name="itemTextColor">@color/selector_nav_item</item>
+    </style>
+    <style name="Widget.KumbaraKala.Button.Outline" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="android:textColor">@color/clay_primary</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.1</item>
+        <item name="android:textSize">10sp</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+        <item name="cornerRadius">24dp</item>
+        <item name="strokeColor">@color/clay_accent</item>
+    </style>
+    <style name="Widget.KumbaraKala.Button.Primary" parent="Widget.MaterialComponents.Button">
+        <item name="android:background">@drawable/bg_button_primary</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.15</item>
+        <item name="android:textSize">10sp</item>
+        <item name="android:paddingTop">16dp</item>
+        <item name="android:paddingBottom">16dp</item>
+        <item name="cornerRadius">24dp</item>
+        <item name="elevation">8dp</item>
+    </style>
+    <style name="Widget.KumbaraKala.Button.WhatsApp" parent="Widget.MaterialComponents.Button">
+        <item name="android:background">@drawable/bg_button_whatsapp</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textAllCaps">true</item>
+        <item name="android:letterSpacing">0.15</item>
+        <item name="android:textSize">10sp</item>
+        <item name="android:paddingTop">16dp</item>
+        <item name="android:paddingBottom">16dp</item>
+        <item name="cornerRadius">24dp</item>
+    </style>
+    <style name="Widget.KumbaraKala.CardView" parent="Widget.MaterialComponents.CardView">
+        <item name="cardBackgroundColor">@color/white</item>
+        <item name="cardCornerRadius">24dp</item>
+        <item name="cardElevation">12dp</item>
+        <item name="cardMaxElevation">16dp</item>
+    </style>
+</resources>

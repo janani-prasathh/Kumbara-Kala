@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Kumbara-Kala</string>
+    <string name="app_tagline">Legacy of Clay</string>
+
+    <!-- Navigation -->
+    <string name="nav_catalog">Catalog</string>
+    <string name="nav_maker">Maker</string>
+
+    <!-- Catalog -->
+    <string name="catalog_title">Digital Story Catalog</string>
+    <string name="catalog_subtitle">Turn your traditional crafts into digital stories that highlight health, science, and heritage.</string>
+    <string name="catalog_badge">Visual Marketing Suite</string>
+    <string name="btn_create_card">Create Story Card</string>
+
+    <!-- Story Generator -->
+    <string name="generating_card">Crafting Story…</string>
+    <string name="btn_generate">Generate Benefit Card</string>
+    <string name="card_ai_note">AI will personalize your Heritage Card</string>
+    <string name="card_legacy_selection">Legacy Selection</string>
+
+    <!-- Artisan -->
+    <string name="meet_maker">Meet the Maker</string>
+    <string name="artisan_legacy">Preserving 5 Generations of Legacy</string>
+    <string name="artisan_label">Legacy Artisan</string>
+    <string name="artisan_name_hint">Potter\'s Name</string>
+    <string name="artisan_phone_hint">+91 00000 00000</string>
+    <string name="artisan_phone_label">Business Phone (Displayed on Card)</string>
+    <string name="artisan_phone_note">Only used for Story Card generation</string>
+    <string name="trust_eco">100% Eco</string>
+    <string name="trust_rural">Support Rural</string>
+    <string name="trust_natural">Natural Cook</string>
+
+    <!-- Card Preview -->
+    <string name="card_title">Legacy Story Card</string>
+    <string name="card_subtitle">Long-press image to save, or share directly on WhatsApp.</string>
+    <string name="card_badge">Generation Successful</string>
+    <string name="btn_share_whatsapp">Share on WhatsApp</string>
+    <string name="btn_save_gallery">Save to Gallery</string>
+    <string name="card_empty_hint">Craft a card to see it here</string>
+
+    <!-- Card Canvas Text -->
+    <string name="card_brand">KUMBARA-KALA • THE LEGACY OF CLAY</string>
+    <string name="card_heritage_by">HERITAGE CRAFT BY</string>
+
+    <!-- Errors -->
+    <string name="error_api_key">Please add your Gemini API key in local.properties</string>
+    <string name="error_network">Network error. Using default benefits.</string>
+    <string name="error_card_save">Failed to save card</string>
+    <string name="card_saved">Card saved to Gallery!</string>
+
+    <!-- WhatsApp Share -->
+    <string name="whatsapp_text">Check out this handcrafted %1$s! It has amazing health benefits. Crafted by %2$s. Reach me at %3$s</string>
+    <string name="whatsapp_not_installed">WhatsApp is not installed</string>
+</resources>

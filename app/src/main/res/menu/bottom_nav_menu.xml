@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/catalogFragment"
+        android:icon="@drawable/ic_catalog"
+        android:title="@string/nav_catalog" />
+    <item
+        android:id="@+id/makerFragment"
+        android:icon="@drawable/ic_maker"
+        android:title="@string/nav_maker" />
+</menu>

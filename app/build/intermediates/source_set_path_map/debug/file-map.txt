@@ -1,0 +1,48 @@
+com.kumbarakala.app-fragment-1.6.2-0 /Users/jananip/.gradle/caches/9.0.0/transforms/0438ac420b5a4f7558625dcd59daa0c8/transformed/fragment-1.6.2/res
+com.kumbarakala.app-lifecycle-viewmodel-ktx-2.7.0-1 /Users/jananip/.gradle/caches/9.0.0/transforms/10479c8f023c260c394fbd878341267d/transformed/lifecycle-viewmodel-ktx-2.7.0/res
+com.kumbarakala.app-customview-poolingcontainer-1.0.0-2 /Users/jananip/.gradle/caches/9.0.0/transforms/2f5a995a29292b8ab1f73ad309c494e4/transformed/customview-poolingcontainer-1.0.0/res
+com.kumbarakala.app-lifecycle-viewmodel-savedstate-2.7.0-3 /Users/jananip/.gradle/caches/9.0.0/transforms/361293000b219eafeae4c8c61f165abd/transformed/lifecycle-viewmodel-savedstate-2.7.0/res
+com.kumbarakala.app-navigation-runtime-2.7.6-4 /Users/jananip/.gradle/caches/9.0.0/transforms/39fe42c38aca1ebb6a9ae00d75248d47/transformed/navigation-runtime-2.7.6/res
+com.kumbarakala.app-lifecycle-process-2.7.0-5 /Users/jananip/.gradle/caches/9.0.0/transforms/417b6a2454a3ea8a74bd850c6e764c39/transformed/lifecycle-process-2.7.0/res
+com.kumbarakala.app-savedstate-ktx-1.2.1-6 /Users/jananip/.gradle/caches/9.0.0/transforms/42dac95749c928845465dd91dfb188ca/transformed/savedstate-ktx-1.2.1/res
+com.kumbarakala.app-coordinatorlayout-1.1.0-7 /Users/jananip/.gradle/caches/9.0.0/transforms/46fdd02e28c779fff8fcc503881bfe7f/transformed/coordinatorlayout-1.1.0/res
+com.kumbarakala.app-lifecycle-livedata-2.7.0-8 /Users/jananip/.gradle/caches/9.0.0/transforms/4934baf90973bd53043c146015fc4f02/transformed/lifecycle-livedata-2.7.0/res
+com.kumbarakala.app-drawerlayout-1.1.1-9 /Users/jananip/.gradle/caches/9.0.0/transforms/53fe1259ace3864a764cca78c96868e8/transformed/drawerlayout-1.1.1/res
+com.kumbarakala.app-activity-ktx-1.8.0-10 /Users/jananip/.gradle/caches/9.0.0/transforms/5825529710e5803746abb81160c3281f/transformed/activity-ktx-1.8.0/res
+com.kumbarakala.app-core-runtime-2.2.0-11 /Users/jananip/.gradle/caches/9.0.0/transforms/62be131d27ac802fe4d60a337644e9e6/transformed/core-runtime-2.2.0/res
+com.kumbarakala.app-navigation-common-2.7.6-12 /Users/jananip/.gradle/caches/9.0.0/transforms/65b4ee5f5d7df454b3f90f9e082ad28c/transformed/navigation-common-2.7.6/res
+com.kumbarakala.app-viewpager2-1.1.0-beta02-13 /Users/jananip/.gradle/caches/9.0.0/transforms/68cbb88a2732a0dc600c727b1b273832/transformed/viewpager2-1.1.0-beta02/res
+com.kumbarakala.app-material-1.11.0-14 /Users/jananip/.gradle/caches/9.0.0/transforms/693872d4339e4907b76c6f6e96167f53/transformed/material-1.11.0/res
+com.kumbarakala.app-appcompat-resources-1.6.1-15 /Users/jananip/.gradle/caches/9.0.0/transforms/6b434ad6c4d0ac8db72ced1ac89a8431/transformed/appcompat-resources-1.6.1/res
+com.kumbarakala.app-startup-runtime-1.1.1-16 /Users/jananip/.gradle/caches/9.0.0/transforms/6c2d752c765c7ebe6c8babcc949cd002/transformed/startup-runtime-1.1.1/res
+com.kumbarakala.app-lifecycle-livedata-core-2.7.0-17 /Users/jananip/.gradle/caches/9.0.0/transforms/6c69d11c0cff0ca74caa66bc31ed30c2/transformed/lifecycle-livedata-core-2.7.0/res
+com.kumbarakala.app-fragment-ktx-1.6.2-18 /Users/jananip/.gradle/caches/9.0.0/transforms/6df4e2a61c944ba76572f11142d180ae/transformed/fragment-ktx-1.6.2/res
+com.kumbarakala.app-lifecycle-viewmodel-2.7.0-19 /Users/jananip/.gradle/caches/9.0.0/transforms/7580ab70aebfaf5ae863b0c9b6584e88/transformed/lifecycle-viewmodel-2.7.0/res
+com.kumbarakala.app-lifecycle-runtime-2.7.0-20 /Users/jananip/.gradle/caches/9.0.0/transforms/76626ac7769300aa5bebd9ea8f833865/transformed/lifecycle-runtime-2.7.0/res
+com.kumbarakala.app-glide-4.16.0-21 /Users/jananip/.gradle/caches/9.0.0/transforms/7a8376ec76f10606624f5806a972e387/transformed/glide-4.16.0/res
+com.kumbarakala.app-slidingpanelayout-1.2.0-22 /Users/jananip/.gradle/caches/9.0.0/transforms/852e4871ab7a68f26606d87106e4ac85/transformed/slidingpanelayout-1.2.0/res
+com.kumbarakala.app-constraintlayout-2.1.4-23 /Users/jananip/.gradle/caches/9.0.0/transforms/864a4074b4b94bb02a58282ea1aac389/transformed/constraintlayout-2.1.4/res
+com.kumbarakala.app-emoji2-1.2.0-24 /Users/jananip/.gradle/caches/9.0.0/transforms/a871652b9185cbe3d4316c7d839a30fe/transformed/emoji2-1.2.0/res
+com.kumbarakala.app-lifecycle-livedata-core-ktx-2.7.0-25 /Users/jananip/.gradle/caches/9.0.0/transforms/a92a3753e76379b3f618141fe3c7428f/transformed/lifecycle-livedata-core-ktx-2.7.0/res
+com.kumbarakala.app-savedstate-1.2.1-26 /Users/jananip/.gradle/caches/9.0.0/transforms/a970bfc2a3124b16d45f44a0c56fcf87/transformed/savedstate-1.2.1/res
+com.kumbarakala.app-navigation-ui-2.7.6-27 /Users/jananip/.gradle/caches/9.0.0/transforms/add399b6564b2f1fc8e7a55292b9f0bc/transformed/navigation-ui-2.7.6/res
+com.kumbarakala.app-lifecycle-runtime-ktx-2.7.0-28 /Users/jananip/.gradle/caches/9.0.0/transforms/b2314c5d5394eaef1c055fb149e62954/transformed/lifecycle-runtime-ktx-2.7.0/res
+com.kumbarakala.app-transition-1.4.1-29 /Users/jananip/.gradle/caches/9.0.0/transforms/b42c9a7caee880fbbc5bc56bb248293a/transformed/transition-1.4.1/res
+com.kumbarakala.app-navigation-fragment-2.7.6-30 /Users/jananip/.gradle/caches/9.0.0/transforms/b8a5771eeb45cf3a8a803df805ecbbd1/transformed/navigation-fragment-2.7.6/res
+com.kumbarakala.app-emoji2-views-helper-1.2.0-31 /Users/jananip/.gradle/caches/9.0.0/transforms/b8a6166394395601f4e08296a0f136d8/transformed/emoji2-views-helper-1.2.0/res
+com.kumbarakala.app-core-1.9.0-32 /Users/jananip/.gradle/caches/9.0.0/transforms/beeb8e3857f345e6aca1eada9515692f/transformed/core-1.9.0/res
+com.kumbarakala.app-window-1.0.0-33 /Users/jananip/.gradle/caches/9.0.0/transforms/bf334176c51f3567f4ab84da64ff84d9/transformed/window-1.0.0/res
+com.kumbarakala.app-profileinstaller-1.3.0-34 /Users/jananip/.gradle/caches/9.0.0/transforms/d37c9c57b64b3044c61a5e102bd093bf/transformed/profileinstaller-1.3.0/res
+com.kumbarakala.app-core-ktx-1.9.0-35 /Users/jananip/.gradle/caches/9.0.0/transforms/de69eeba0eadbddf4788f1b6eecd3cf9/transformed/core-ktx-1.9.0/res
+com.kumbarakala.app-appcompat-1.6.1-36 /Users/jananip/.gradle/caches/9.0.0/transforms/e27f338fec498cedd5b102b23c83b517/transformed/appcompat-1.6.1/res
+com.kumbarakala.app-activity-1.8.0-37 /Users/jananip/.gradle/caches/9.0.0/transforms/eda45292f2c938b3eec4d0d25fdaea3f/transformed/activity-1.8.0/res
+com.kumbarakala.app-annotation-experimental-1.3.0-38 /Users/jananip/.gradle/caches/9.0.0/transforms/f2330e6ba580f1364b2e84c0cdc4d3ae/transformed/annotation-experimental-1.3.0/res
+com.kumbarakala.app-cardview-1.0.0-39 /Users/jananip/.gradle/caches/9.0.0/transforms/feb110528bf52a7a0625ae9ca6b6a011/transformed/cardview-1.0.0/res
+com.kumbarakala.app-recyclerview-1.3.2-40 /Users/jananip/.gradle/caches/9.0.0/transforms/fee292d24af7609262ef6749e2f04cb8/transformed/recyclerview-1.3.2/res
+com.kumbarakala.app-pngs-41 /Users/jananip/Downloads/KumbaraKala 2/app/build/generated/res/pngs/debug
+com.kumbarakala.app-resValues-42 /Users/jananip/Downloads/KumbaraKala 2/app/build/generated/res/resValues/debug
+com.kumbarakala.app-packageDebugResources-43 /Users/jananip/Downloads/KumbaraKala 2/app/build/intermediates/incremental/debug/packageDebugResources/merged.dir
+com.kumbarakala.app-packageDebugResources-44 /Users/jananip/Downloads/KumbaraKala 2/app/build/intermediates/incremental/debug/packageDebugResources/stripped.dir
+com.kumbarakala.app-merged_res-45 /Users/jananip/Downloads/KumbaraKala 2/app/build/intermediates/merged_res/debug
+com.kumbarakala.app-debug-46 /Users/jananip/Downloads/KumbaraKala 2/app/src/debug/res
+com.kumbarakala.app-main-47 /Users/jananip/Downloads/KumbaraKala 2/app/src/main/res
